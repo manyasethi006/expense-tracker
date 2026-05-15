@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expense Tracker</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>Expense Tracker</h1>
+
+  <!-- LOGIN -->
+
+  <div id="auth-section">
+
+    <input type="email" id="email" placeholder="Enter Email">
+
+    <input type="password" id="password" placeholder="Enter Password">
+
+    <button id="signupBtn">Sign Up</button>
+
+    <button id="loginBtn">Login</button>
+
+    <button id="forgotBtn">Forgot Password</button>
+
+  </div>
+
+  <!-- APP -->
+
+  <div id="app-section" style="display:none;">
+
+    <h2 id="balance">Balance: ₹0</h2>
+
+    <button id="logoutBtn">Logout</button>
+
+    <button id="themeBtn">Dark Mode</button>
+
+    <div class="dashboard">
+
+      <div class="card">
+        <h3>Total Expenses</h3>
+        <p id="totalExpense">₹0</p>
+      </div>
+
+      <div class="card">
+        <h3>Monthly Spending</h3>
+        <p id="monthlySpending">₹0</p>
+      </div>
+
+      <div class="card">
+        <h3>Highest Category</h3>
+        <p id="highestCategory">None</p>
+      </div>
+
+    </div>
+
+    <h3>Add Expense</h3>
+
+    <form id="expenseForm">
+
+      <input
+        type="text"
+        id="title"
+        placeholder="Expense Title"
+        required
+      >
+
+      <input
+        type="number"
+        id="amount"
+        placeholder="Amount"
+        required
+      >
+
+      <select id="category">
+
+        <option>Food</option>
+        <option>Travel</option>
+        <option>Shopping</option>
+        <option>Bills</option>
+
+      </select>
+
+      <input type="date" id="date">
+
+      <textarea
+        id="notes"
+        placeholder="Notes"
+      ></textarea>
+
+      <button type="submit">
+        Add Expense
+      </button>
+
+    </form>
+<div class="search-box">
+
+  <h3>Search Expenses</h3>
+
+  <input type="text" id="searchTitle" placeholder="Search by title">
+
+  <select id="searchCategory">
+    <option value="">All Categories</option>
+    <option>Food</option>
+    <option>Travel</option>
+    <option>Shopping</option>
+    <option>Bills</option>
+  </select>
+
+  <input type="date" id="searchDate">
+
+  <input type="number" id="minAmount" placeholder="Minimum Amount">
+
+  <input type="number" id="maxAmount" placeholder="Maximum Amount">
+
+  <button id="searchBtn">Search</button>
+
+</div>
+    <h3>Recent Transactions</h3>
+
+    <ul id="list"></ul>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
